@@ -1,0 +1,2 @@
+import CrudPage from "../../components/CrudPage";
+export default function SubjectList(){return <CrudPage resource="subjects" title="Subjects" subtitle="Manage subjects" addPath="/subjects/add" columns={[{key:'id',label:'ID'},{key:'subjectCode',label:'Subject Code'},{key:'subjectName',label:'Subject Name'},{key:'description',label:'Description'},{key:'credits',label:'Credits'},{key:'status',label:'Status'}]} renderRow={x=><>{['id','subjectCode','subjectName','description','credits','status'].map(k=><td key={k}>{x[k]??'-'}</td>)}</>}/>}

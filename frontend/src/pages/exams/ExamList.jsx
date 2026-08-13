@@ -1,0 +1,2 @@
+import CrudPage from "../../components/CrudPage";
+export default function ExamList(){return <CrudPage resource="exams" title="Exams" subtitle="Manage exams" addPath="/exams/add" columns={[{key:'id',label:'ID'},{key:'examName',label:'Exam Name'},{key:'examType',label:'Exam Type'},{key:'academicYear',label:'Academic Year'},{key:'examDate',label:'Exam Date'},{key:'status',label:'Status'}]} renderRow={x=><>{['id','examName','examType','academicYear','examDate','status'].map(k=><td key={k}>{x[k]??'-'}</td>)}</>}/>}

@@ -1,0 +1,2 @@
+import CrudPage from "../../components/CrudPage";
+export default function ClassList(){return <CrudPage resource="classes" title="Classes" subtitle="Manage classes" addPath="/classes/add" columns={[{key:'id',label:'ID'},{key:'className',label:'Class Name'},{key:'description',label:'Description'},{key:'status',label:'Status'},{key:'createdAt',label:'Created At'}]} renderRow={x=><>{['id','className','description','status','createdAt'].map(k=><td key={k}>{x[k]??'-'}</td>)}</>}/>}

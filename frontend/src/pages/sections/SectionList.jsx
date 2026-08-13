@@ -1,0 +1,2 @@
+import CrudPage from "../../components/CrudPage";
+export default function SectionList(){return <CrudPage resource="sections" title="Sections" subtitle="Manage sections" addPath="/sections/add" columns={[{key:'id',label:'ID'},{key:'sectionName',label:'Section'},{key:'capacity',label:'Capacity'},{key:'className',label:'Class'},{key:'status',label:'Status'}]} renderRow={x=><>{['id','sectionName','capacity','className','status'].map(k=><td key={k}>{x[k]??'-'}</td>)}</>}/>}
